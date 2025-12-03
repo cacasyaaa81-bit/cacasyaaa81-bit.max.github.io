@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keranjang Belanja - Pinky Lux Accessories</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #F5F5DC; }
+        .pink-bg { background-color: #FFB6C1; }
+        .pink-text { color: #E75480; }
+        .cream-bg { background-color: #F5F5DC; }
+        .card-shadow { box-shadow: 0 4px 6px -1px rgba(255, 182, 193, 0.4), 0 2px 4px -2px rgba(255, 182, 193, 0.4); }
+    </style>
+</head>
+<body class="cream-bg min-h-screen flex flex-col">
+
+   
+    <header class="pink-bg shadow-md sticky top-0 z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+               
+                <a href="index.html" class="text-2xl font-bold pink-text tracking-wider">Pinky Lux</a>
+
+                
+                <nav class="hidden md:flex space-x-6">
+                    <a href="index.html" class="text-white font-medium hover:text-pink-200 transition duration-150 py-2 border-b-2 border-transparent hover:border-white">Beranda</a>
+                    <a href="produk.html" class="text-white font-medium hover:text-pink-200 transition duration-150 py-2 border-b-2 border-transparent hover:border-white">Produk</a>
+                    <a href="tentang_kami.html" class="text-white font-medium hover:text-pink-200 transition duration-150 py-2 border-b-2 border-transparent hover:border-white">Tentang Kami</a>
+                    <a href="kontak.html" class="text-white font-medium hover:text-pink-200 transition duration-150 py-2 border-b-2 border-transparent hover:border-white">Kontak</a>
+                    <a href="keranjang.html" class="pink-text bg-white px-3 py-2 rounded-full font-bold hover:bg-pink-50 transition duration-150 shadow-inner">Keranjang (2)</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+   
+    <main class="flex-grow max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <h1 class="text-4xl font-extrabold pink-text mb-10 text-center">Keranjang Belanja Anda</h1>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+          
+            <div class="lg:col-span-2 space-y-4">
+                
+              
+                <div class="bg-white rounded-xl card-shadow p-4 flex items-center space-x-4">
+                    <img src="https://placehold.co/100x100/FFB6C1/FFFFFF?text=Kalung" alt="Kalung Mutiara Soft" class="w-24 h-24 object-cover rounded-lg">
+                    <div class="flex-grow">
+                        <h2 class="text-xl font-semibold pink-text">Kalung Mutiara Soft</h2>
+                        <p class="text-gray-600">Warna: Pink Soft</p>
+                        <p class="text-lg font-bold pink-text mt-1">Rp 350.000</p>
+                    </div>
+                    <div class="flex items-center space-x-2">
+                        <input type="number" value="1" min="1" class="w-16 p-1 border border-pink-200 rounded text-center">
+                        <button class="text-red-500 hover:text-red-700 font-semibold text-sm">Hapus</button>
+                    </div>
+                </div>
+
+            
+                <div class="bg-white rounded-xl card-shadow p-4 flex items-center space-x-4">
+                    <img src="https://placehold.co/100x100/F5F5DC/E75480?text=Anting" alt="Anting Bunga Cream" class="w-24 h-24 object-cover rounded-lg">
+                    <div class="flex-grow">
+                        <h2 class="text-xl font-semibold pink-text">Anting Bunga Cream</h2>
+                        <p class="text-gray-600">Warna: Creamy Look</p>
+                        <p class="text-lg font-bold pink-text mt-1">Rp 180.000</p>
+                    </div>
+                    <div class="flex items-center space-x-2">
+                        <input type="number" value="1" min="1" class="w-16 p-1 border border-pink-200 rounded text-center">
+                        <button class="text-red-500 hover:text-red-700 font-semibold text-sm">Hapus</button>
+                    </div>
+                </div>
+
+                <a href="produk.html" class="inline-block pink-text mt-4 hover:underline">← Lanjutkan Belanja</a>
+            </div>
+
+           
+            <div class="bg-white rounded-xl card-shadow p-6 h-fit">
+                <h2 class="text-2xl font-bold pink-text mb-4">Ringkasan Pesanan</h2>
+                <div class="space-y-3 border-b pb-4 mb-4 text-gray-700">
+                    <div class="flex justify-between">
+                        <span>Subtotal (2 Item)</span>
+                        <span class="font-semibold">Rp 530.000</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span>Diskon</span>
+                        <span class="text-green-500 font-semibold">Rp 0</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span>Biaya Pengiriman</span>
+                        <span class="font-semibold">Rp 20.000</span>
+                    </div>
+                </div>
+                
+                <div class="flex justify-between text-2xl font-extrabold pink-text mb-6">
+                    <span>Total Pembayaran</span>
+                    <span>Rp 550.000</span>
+                </div>
+
+                <button class="w-full pink-bg text-white font-bold py-3 rounded-xl shadow-md hover:bg-pink-400 transition duration-300">
+                    Lanjut ke Pembayaran
+                </button>
+            </div>
+        </div>
+    </main>
+
+   
+    <footer class="pink-bg mt-12 py-8">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p class="text-white text-sm">&copy; 2025 Pinky Lux Accessories. Hak Cipta Dilindungi.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail Produk - Pinky Lux Accessories</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #F5F5DC; }
+        .pink-bg { background-color: #FFB6C1; }
+        .pink-text { color: #E75480; }
+        .cream-bg { background-color: #F5F5DC; }
+        .card-shadow { box-shadow: 0 4px 6px -1px rgba(255, 182, 193, 0.4), 0 2px 4px -2px rgba(255, 182, 193, 0.4); }
+    </style>
+</head>
+<body class="cream-bg min-h-screen flex flex-col">
+
+  
+    <header class="pink-bg shadow-md sticky top-0 z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+             
+                <a href="index.html" class="text-2xl font-bold pink-text tracking-wider">Pinky Lux</a>
+
+               
+                <nav class="hidden md:flex space-x-6">
+                    <a href="index.html" class="text-white font-medium hover:text-pink-200 transition duration-150 py-2 border-b-2 border-transparent hover:border-white">Beranda</a>
+                    <a href="produk.html" class="text-white font-medium hover:text-pink-200 transition duration-150 py-2 border-b-2 border-transparent hover:border-white">Produk</a>
+                    <a href="tentang_kami.html" class="text-white font-medium hover:text-pink-200 transition duration-150 py-2 border-b-2 border-transparent hover:border-white">Tentang Kami</a>
+                    <a href="kontak.html" class="text-white font-medium hover:text-pink-200 transition duration-150 py-2 border-b-2 border-transparent hover:border-white">Kontak</a>
+                    <a href="keranjang.html" class="pink-text bg-white px-3 py-2 rounded-full font-bold hover:bg-pink-50 transition duration-150 shadow-inner">Keranjang (0)</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+   
+    <main class="flex-grow max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <div class="bg-white rounded-xl card-shadow p-6 lg:p-10 grid grid-cols-1 lg:grid-cols-2 gap-8">
+           
+            <div class="lg:sticky lg:top-24 h-fit">
+                <img src="https://placehold.co/600x500/FFB6C1/FFFFFF?text=Kalung+Mutiara+Soft" alt="Kalung Mutiara Soft" class="w-full h-auto object-cover rounded-xl shadow-lg mb-4">
+                <div class="flex space-x-2">
+                    <img src="https://placehold.co/100x80/F5F5DC/E75480?text=View+1" alt="Thumbnail 1" class="w-1/4 rounded-lg border-2 border-pink-300 cursor-pointer">
+                    <img src="https://placehold.co/100x80/F5F5DC/E75480?text=View+2" alt="Thumbnail 2" class="w-1/4 rounded-lg opacity-70 cursor-pointer">
+                    <img src="https://placehold.co/100x80/F5F5DC/E75480?text=View+3" alt="Thumbnail 3" class="w-1/4 rounded-lg opacity-70 cursor-pointer">
+                </div>
+            </div>
+
+        
+            <div>
+                <h1 class="text-3xl font-bold pink-text mb-2">Kalung Mutiara Soft</h1>
+                <p class="text-sm text-gray-500 mb-4">Kategori: Kalung & Perhiasan</p>
+                <p class="text-4xl font-extrabold pink-text mb-6">Rp 350.000</p>
+                
+                <p class="text-gray-700 leading-relaxed mb-6">Kalung mutiara yang dirangkai dengan cermat, menampilkan kilauan lembut dari mutiara sintetis berwarna pink soft. Tali pengait berwarna cream memberikan kesan mewah dan feminim. Sangat cocok untuk acara formal maupun kado spesial.</p>
+
+                
+                <div class="mb-6">
+                    <h3 class="text-lg font-semibold pink-text mb-2">Pilihan Warna</h3>
+                    <div class="flex space-x-3">
+                        <div class="w-6 h-6 rounded-full bg-pink-300 ring-2 ring-pink-500 cursor-pointer" title="Soft Pink"></div>
+                        <div class="w-6 h-6 rounded-full bg-yellow-100 ring-1 ring-gray-300 cursor-pointer" title="Cream"></div>
+                        <div class="w-6 h-6 rounded-full bg-pink-500 ring-1 ring-gray-300 cursor-pointer" title="Rose Gold"></div>
+                    </div>
+                </div>
+
+                <div class="mb-8">
+                    <h3 class="text-lg font-semibold pink-text mb-2">Jumlah</h3>
+                    <input type="number" value="1" min="1" class="w-20 p-2 border-2 border-pink-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-pink-300">
+                </div>
+                
+                
+                <button class="w-full pink-bg text-white font-bold py-3 rounded-xl shadow-md hover:bg-pink-400 transition duration-300 mb-3">
+                    <svg class="w-5 h-5 inline mr-2 -mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                    Tambahkan ke Keranjang
+                </button>
+                <button class="w-full bg-white pink-text border border-pink-300 font-bold py-3 rounded-xl shadow-md hover:bg-pink-100 transition duration-300">
+                    Beli Sekarang
+                </button>
+            </div>
+        </div>
+    </main>
+
+   
+    <footer class="pink-bg mt-12 py-8">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p class="text-white text-sm">&copy; 2025 Pinky Lux Accessories. Hak Cipta Dilindungi.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
